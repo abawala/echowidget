@@ -18,7 +18,7 @@
     const EchoChatWidget = {
         config: {
             webhookUrl: 'https://n8n.n8n-abawala.uk/webhook/06f777e5-7308-4331-a23e-5185c3665011/chat',
-            position: 'bottom-right',
+            position: 'bottom-left',
             sessionId: 'session_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9)
         },
 
